@@ -4,7 +4,7 @@
 
 ## About this project
 
-This project was made for the Final project of EET311 Computer Solutions to Engineering problems. This project uses the PYNQ-Z1 FPGA as a functioning Oscilloscope that can read as high as \+/- 10Vpp. 
+This project was made for the Final project of EET311 Computer Solutions to Engineering problems at Pennsylvania College of Technology. This project uses the PYNQ-Z1 FPGA as a functioning Oscilloscope that can read as high as \+/- 10Vpp. 
 
 ## Physical Circuit
 
