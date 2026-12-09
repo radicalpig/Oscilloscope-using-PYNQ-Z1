@@ -28,7 +28,7 @@ The hardware was made on Vivado and it is really pretty simple as it sports a XA
 
 ## C code
 
-The next part of the process is the C code found in *Voltmeter.c* its nothing too special it is simply taking the voltage read then doing the inverse of the original formula to scale back up the voltage. It then prints that voltage into the COM port over serial.  There is also lines of code in there to force the XADC into bipolar mode as my hardware was having issues where it wasn't actually going into bipolar mode despite being set to
+The next part of the process is the C code found in [*Voltmeter.c*](https://github.com/radicalpig/Oscilloscope-using-PYNQ-Z1/blob/main/Voltmeter.xsa) its nothing too special it is simply taking the voltage read then doing the inverse of the original formula to scale back up the voltage. It then prints that voltage into the COM port over serial.  There is also lines of code in there to force the XADC into bipolar mode as my hardware was having issues where it wasn't actually going into bipolar mode despite being set to
 
 ## Sample Rate
 
@@ -40,7 +40,7 @@ The way that we went about communicating the two together is by having C print t
 
 ## Python
 
-The python program's job is to take the info and graph it over time. It also provides a nice interface for you to interact with. It also features a function generator simulator as well. For full transparency this program was made with the assistance of ChatGPT. 
+The python program's ([*Oscope.py*](https://github.com/radicalpig/Oscilloscope-using-PYNQ-Z1/blob/main/Oscope.py)) job is to take the info and graph it over time. It also provides a nice interface for you to interact with. It also features a function generator simulator as well. For full transparency this program was made with the assistance of ChatGPT. 
 
 The libraries you will need outside of pythons built in ones is the latest version of:
 
