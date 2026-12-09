@@ -28,7 +28,7 @@ The hardware was made on Vivado and it is really pretty simple as it sports a XA
 
 ## C code
 
-The next part of the process is the C code found in [*Voltmeter.c*](https://github.com/radicalpig/Oscilloscope-using-PYNQ-Z1/blob/main/Voltmeter.xsa) its nothing too special it is simply taking the voltage read then doing the inverse of the original formula to scale back up the voltage. It then prints that voltage into the COM port over serial.  There is also lines of code in there to force the XADC into bipolar mode as my hardware was having issues where it wasn't actually going into bipolar mode despite being set to
+The next part of the process is the C code found in [*Voltmeter.c*](https://github.com/radicalpig/Oscilloscope-using-PYNQ-Z1/blob/main/Voltmeter.c) its nothing too special it is simply taking the voltage read then doing the inverse of the original formula to scale back up the voltage. It then prints that voltage into the COM port over serial.  There is also lines of code in there to force the XADC into bipolar mode as my hardware was having issues where it wasn't actually going into bipolar mode despite being set to
 
 ## Sample Rate
 
